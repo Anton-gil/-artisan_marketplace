@@ -1,7 +1,8 @@
+import os
 import google.generativeai as genai
 
-# Configure your Gemini API key
-genai.configure(api_key="AIzaSyB87k8kALec7yPKR6fYySgi19HA0hwCGnw")
+# Configure your Gemini API key via environment variable (never hardcode it)
+genai.configure(api_key=os.environ["GEMINI_API_KEY"])
 
 # List available models
 models = genai.list_models()
